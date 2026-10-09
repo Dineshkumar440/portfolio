@@ -450,6 +450,8 @@ header{
 
     margin-bottom:35px;
 
+    text-align: left;
+
 }
 
 .home-buttons{
@@ -757,6 +759,8 @@ header{
     color:var(--text);
 
     line-height:1.8;
+
+    text-align: left;
 
 }
 
@@ -1294,6 +1298,7 @@ header{
     color:var(--text);
     line-height:1.8;
     font-size:16px;
+    text-align: left;
 }
 
 /* ===========================
@@ -1489,7 +1494,10 @@ header{
     color:var(--text);
     line-height:1.8;
     margin-bottom:35px;
+    text-align: left;
+    margin-left: 40px;
 }
+
 
 .contact-item{
     display:flex;
@@ -1788,8 +1796,13 @@ section{
 @media(max-width:480px){
 
 .home-image img{
+    margin-top: 15px;
     width:250px;
     height:250px;
+}
+
+.home-content h1{
+    font-size: 35px;
 }
 
 .logo h2{

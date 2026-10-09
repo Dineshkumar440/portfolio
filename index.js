@@ -127,11 +127,10 @@ window.addEventListener("scroll",()=>{
 const typingElement = document.getElementById("typing");
 
 const words = [
-    "Python Full Stack Developer",
+    "Full Stack Developer",
     "Python Developer",
     "Django Developer",
     "Backend Developer",
-    "Front-end Developer",
     "Software Engineer"
 ];
 
